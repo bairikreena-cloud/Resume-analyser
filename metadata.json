@@ -1,0 +1,6 @@
+{
+  "name": "Resume Analyser",
+  "description": "An AI-powered ATS resume analysis and optimization dashboard comparing resumes with job descriptions using Gemini 2.5 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
